@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="senha.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>te amo</title>
+    <link rel="icon" href="assets/heart.ico" type="image/x-icon">    <title>te amo</title>
+</head>
+<body>
+<div class="campo-senha-container">
+<input class="campo-senha" autocomplete="off" />
+<button class="botao-enviar" onclick="verificarSenha()">Enviar</button>
+<script>
+    const campoSenha = document.querySelector('.campo-senha');
+
+    campoSenha.addEventListener('keydown', function(event) {
+        if (event.key === 'Enter') {
+            verificarSenha();
+        }
+    });
+
+    function verificarSenha() {
+        var senha = document.querySelector('.campo-senha').value;
+        if (senha === '280920252209') {
+            window.location.href = 'correto.html';
+        } else {
+            window.location.href = 'errado.html';
+        }
+    }
+</script>
+</div>
+</body>
+</html>

@@ -1,0 +1,36 @@
+@font-face {
+  font-family: 'Stardew Valley';
+  src: url('fonts/Stardew-Valley.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-image: url('assets/pedido.png');
+  background-repeat: no-repeat;  
+  background-size: cover;
+  background-color: black;
+  background-position: center;
+  min-height: 100vh;
+}
+button {
+  width: 200px;
+  height: 100px;
+  background: url('assets/botao.png') no-repeat center center;
+  background-size: contain;
+  border: none;
+  cursor: pointer;
+  outline: none;
+  color: transparent;
+  text-shadow: none;
+  position: absolute;
+  left: 50%;
+  top: 65%;
+  transform: translate(-50%, -50%);
+}

@@ -1,0 +1,61 @@
+@font-face {
+  font-family: 'Stardew Valley';
+  src: url('fonts/Stardew-Valley.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-repeat: no-repeat;  
+  background-size: cover;
+  background-image: url('assets/correto.png');
+  background-position: center;
+  min-height: 100vh;
+}
+
+h1 {
+  font-family: 'Stardew Valley', sans-serif;
+  color: white;
+  text-align: center;
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 60px;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+h2 {
+  font-family: 'Stardew Valley', sans-serif;
+  color: white;
+  text-align: center;
+  position: absolute;
+  top: 70%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 48px;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+button {
+  width: 50px;
+  height: 50px;
+  background: url('assets/seta.png') no-repeat center center;
+  background-size: contain;
+  border: none;
+  cursor: pointer;
+  outline: none;
+  color: transparent;
+  text-shadow: none;
+  position: fixed;
+  left: 90%;
+  bottom: 5%;
+  transform: translateX(-50%);
+  z-index: 10;
+}

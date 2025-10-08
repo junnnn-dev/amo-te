@@ -1,0 +1,60 @@
+@font-face {
+  font-family: 'Stardew Valley';
+  src: url('fonts/Stardew-Valley.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-repeat: no-repeat;  
+  background-size: cover;
+  background-image: url('assets/senha.png');
+  background-position: center;
+  min-height: 100vh;
+}
+
+.campo-senha-container {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.campo-senha {
+  font-family: 'Stardew Valley', sans-serif;
+  background-color: transparent;
+
+  width: 776px;
+  height: 100px;
+  font-size: 32px;
+  border: none;
+  outline: none;
+  color: rgb(0, 2, 136);              /* Texto visível */
+  caret-color:rgb(2, 0, 99);
+  background-color: transparent;
+  pointer-events: auto;
+  padding-left: 280px;        /* Ajuste para alinhar o cursor ao início do campo */
+  box-sizing: border-box;    /* Garante que o padding não ultrapasse o tamanho */
+}
+
+button {
+  width: 100px;
+  height: 100px;
+  background: url('assets/seta.png') no-repeat center center;
+  background-size: contain;
+  border: none;
+  cursor: pointer;
+  outline: none;
+  color: transparent;
+  text-shadow: none;
+  position: absolute;
+  left: 110%;
+  top: 180%;
+  transform: translate(-50%, -50%);
+}
